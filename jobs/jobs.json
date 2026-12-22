@@ -1,105 +1,57 @@
 {
-  "scrapedAt": "2026-12-21T19:56:07.474Z",
-  "totalJobs": 135,
-  "filteredJobs": 54,
-  "newJobs": 12,
+  "scrapedAt": "2026-12-22T06:58:05.819Z",
+  "totalJobs": 136,
+  "filteredJobs": 56,
+  "newJobs": 6,
   "scrapeErrors": 0,
   "jobs": [
     {
-      "title": "Senior Account Manager, Restaurant Partnerships (SMB) – Uber Eats Poland",
-      "link": "https://jobs.uber.com/en/jobs/306708/",
+      "title": "Partner Engineer",
+      "link": "https://jobs.uber.com/en/jobs/306180/",
       "location": "Not specified",
-      "description": "Senior Account Manager, Restaurant Partnerships (SMB) – Uber Eats Poland",
+      "description": "Partner Engineer",
       "company": "Uber",
-      "scrapedAt": "2026-12-21T19:55:46.544Z"
+      "scrapedAt": "2026-12-22T06:57:46.439Z"
     },
     {
-      "title": "Senior Associate, Social Media & Influencer",
-      "link": "https://jobs.uber.com/en/jobs/304205/",
+      "title": "Senior Strategy & Operations Associate",
+      "link": "https://jobs.uber.com/en/jobs/306335/",
       "location": "Not specified",
-      "description": "Senior Associate, Social Media & Influencer",
+      "description": "Senior Strategy & Operations Associate",
       "company": "Uber",
-      "scrapedAt": "2026-12-21T19:55:46.544Z"
+      "scrapedAt": "2026-12-22T06:57:46.439Z"
     },
     {
-      "title": "Ops Engineering Manager • Site Reliability ",
-      "link": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009008-ops-engineering-manager-site-reliability",
-      "location": "Bengaluru, Karnataka, India",
-      "description": "Engineering - Full-time",
-      "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
-    },
-    {
-      "title": "Forward Deployed Engineer - Denmark",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR349190/forward-deployed-engineer-denmark/",
+      "title": "Principal Software Engineer, Infrastructure & Service Mesh",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR368846/principal-software-engineer-infrastructure-service-mesh/",
       "location": "Not specified",
-      "description": "Forward Deployed Engineer - Denmark",
+      "description": "Principal Software Engineer, Infrastructure & Service Mesh",
       "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
     },
     {
-      "title": "Senior Offensive Security Researcher",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR353563/senior-offensive-security-researcher/",
+      "title": "Senior Member of Technical Staff: Autonomous AI Security",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR369641/senior-member-of-technical-staff-autonomous-ai-security/",
       "location": "Not specified",
-      "description": "Senior Offensive Security Researcher",
+      "description": "Senior Member of Technical Staff: Autonomous AI Security",
       "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
     },
     {
-      "title": "Solution Engineer - Regrello",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR363123/solution-engineer-regrello/",
+      "title": "Senior Software Engineer - Management Plane Engineering",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR369964/senior-software-engineer-management-plane-engineering/",
       "location": "Not specified",
-      "description": "Solution Engineer - Regrello",
+      "description": "Senior Software Engineer - Management Plane Engineering",
       "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
     },
     {
-      "title": "Staff Software Engineer, Data Infrastructure",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR363305/staff-software-engineer-data-infrastructure/",
+      "title": "Security GRC Senior Analyst",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR370176/security-grc-senior-analyst/",
       "location": "Not specified",
-      "description": "Staff Software Engineer, Data Infrastructure",
+      "description": "Security GRC Senior Analyst",
       "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
-    },
-    {
-      "title": "Technical Operations Senior Analyst",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR366146/technical-operations-senior-analyst/",
-      "location": "Not specified",
-      "description": "Technical Operations Senior Analyst",
-      "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
-    },
-    {
-      "title": "Senior Success Architect - Marketing cloud",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR369850/senior-success-architect-marketing-cloud/",
-      "location": "Not specified",
-      "description": "Senior Success Architect - Marketing cloud",
-      "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
-    },
-    {
-      "title": "Senior Motion Designer",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR370384/senior-motion-designer/",
-      "location": "Not specified",
-      "description": "Senior Motion Designer",
-      "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
-    },
-    {
-      "title": "Sr. Solution Engineer - Service Cloud",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR372731/sr-solution-engineer-service-cloud/",
-      "location": "Not specified",
-      "description": "Sr. Solution Engineer - Service Cloud",
-      "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
-    },
-    {
-      "title": "Senior Account Solution Engineer SMB - German Speaking",
-      "link": "https://www.salesforce.com/company/careers/jobs/JR373244/senior-account-solution-engineer-smb-german-speaking/",
-      "location": "Not specified",
-      "description": "Senior Account Solution Engineer SMB - German Speaking",
-      "company": "Salesforce",
-      "scrapedAt": "2026-12-21T19:55:56.721Z"
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
     },
     {
       "title": "Sr. Software Engineer",
@@ -107,7 +59,7 @@
       "location": "Not specified",
       "description": "Sr. Software Engineer",
       "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
     },
     {
       "title": "Sr Software Engineer, Amazon Now",
@@ -115,7 +67,7 @@
       "location": "Not specified",
       "description": "Sr Software Engineer, Amazon Now",
       "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
     },
     {
       "title": "Principal Software Engineer, Alexa AI (AURORA)",
@@ -123,31 +75,7 @@
       "location": "Not specified",
       "description": "Principal Software Engineer, Alexa AI (AURORA)",
       "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
-    },
-    {
-      "title": "Sr. Software Engineer, AI Trust and Innovation",
-      "link": "https://atoz.amazon/en-us/jobs/job/10596568",
-      "location": "Not specified",
-      "description": "Sr. Software Engineer, AI Trust and Innovation",
-      "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
-    },
-    {
-      "title": "Software Engineer II, Selection Monitoring, Selection Monitoring",
-      "link": "https://atoz.amazon/en-us/jobs/job/10603048",
-      "location": "Not specified",
-      "description": "Software Engineer II, Selection Monitoring, Selection Monitoring",
-      "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
-    },
-    {
-      "title": "Principal Software Engineer, Fulfillment by Amazon - IOS",
-      "link": "https://atoz.amazon/en-us/jobs/job/10530757",
-      "location": "Not specified",
-      "description": "Principal Software Engineer, Fulfillment by Amazon - IOS",
-      "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
     },
     {
       "title": "Principal Software Engineer, Device Cloud Core Services",
@@ -155,7 +83,31 @@
       "location": "Not specified",
       "description": "Principal Software Engineer, Device Cloud Core Services",
       "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
+    },
+    {
+      "title": "Software Engineer II, Selection Monitoring, Selection Monitoring",
+      "link": "https://atoz.amazon/en-us/jobs/job/10603048",
+      "location": "Not specified",
+      "description": "Software Engineer II, Selection Monitoring, Selection Monitoring",
+      "company": "Amazon",
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
+    },
+    {
+      "title": "Principal Software Engineer, Fulfillment by Amazon - IOS",
+      "link": "https://atoz.amazon/en-us/jobs/job/10530757",
+      "location": "Not specified",
+      "description": "Principal Software Engineer, Fulfillment by Amazon - IOS",
+      "company": "Amazon",
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
+    },
+    {
+      "title": "Sr. Software Engineer, AI Trust and Innovation",
+      "link": "https://atoz.amazon/en-us/jobs/job/10596568",
+      "location": "Not specified",
+      "description": "Sr. Software Engineer, AI Trust and Innovation",
+      "company": "Amazon",
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
     },
     {
       "title": "Principal Software Engineer, Prime Video Commerce Tech",
@@ -163,7 +115,15 @@
       "location": "Not specified",
       "description": "Principal Software Engineer, Prime Video Commerce Tech",
       "company": "Amazon",
-      "scrapedAt": "2026-12-21T19:54:21.882Z"
+      "scrapedAt": "2026-12-22T06:56:21.253Z"
+    },
+    {
+      "title": "Ops Engineering Manager • Site Reliability ",
+      "link": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009008-ops-engineering-manager-site-reliability",
+      "location": "Bengaluru, Karnataka, India",
+      "description": "Engineering - Full-time",
+      "company": "PhonePe",
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Site Reliability Engineer (1-4years)",
@@ -171,7 +131,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Senior Product Designer",
@@ -179,7 +139,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Design - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Software Engineer, Backend  (5-7 years) ",
@@ -187,7 +147,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Software Engineer, Backend (7 to 10 years) ",
@@ -195,7 +155,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Software Engineer, Backend (5 to 7 years) ",
@@ -203,7 +163,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Software Engineer, Backend (3-5 years)",
@@ -211,7 +171,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Engineering Manager, Backend - PhonePe Business Solutions",
@@ -219,7 +179,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Senior Executive, Process Designer",
@@ -227,7 +187,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Customer Service - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Senior Manager, Category Management",
@@ -235,7 +195,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Business Development - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Site Reliability Engineer (1 to 3 Years) - Pune",
@@ -243,7 +203,7 @@
       "location": "Pune, Maharashtra, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Senior Manager, Technology Audit",
@@ -251,7 +211,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Accounting/Auditing - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Senior Manager, Consumer Payments Compliance",
@@ -259,7 +219,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Other - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Senior Product Manager",
@@ -267,7 +227,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Product Management - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
@@ -275,7 +235,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore",
@@ -283,7 +243,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Software Engineer (2 to 4 Years) - SRE Tools",
@@ -291,7 +251,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Site Reliability Engineer - 4 to 8 years",
@@ -299,7 +259,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
@@ -307,7 +267,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Site Reliability Engineer (4 to 8 Years) - Azure",
@@ -315,7 +275,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Product Solution Engineer, BFSI",
@@ -323,7 +283,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Software Engineer - iOS ",
@@ -331,7 +291,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.979Z"
     },
     {
       "title": "Solutions Engineer",
@@ -339,7 +299,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Other - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Software Engineer (3 to 5 Years) - SRE Tools",
@@ -347,7 +307,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Software Engineer, Backend  (3-5 years) ",
@@ -355,7 +315,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Software Engineer (3-5)",
@@ -363,7 +323,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Software Engineer (Data Platform, 3-5 years)",
@@ -371,7 +331,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Platform Engineer 1",
@@ -379,7 +339,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Platform Engineer 2",
@@ -387,7 +347,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Senior Executive, Anti Corruption",
@@ -395,7 +355,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Strategy/Planning - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Staff Engineer - Kafka Codebase and Internals",
@@ -403,7 +363,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Product Solution Engineer, Product Support",
@@ -411,7 +371,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Engineering - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Site Reliability Engineer (4 to 8 Years) Core Infrastructure Team",
@@ -419,7 +379,7 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Information Technology - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
     },
     {
       "title": "Senior Executive, Financial Services Compliance",
@@ -427,7 +387,63 @@
       "location": "Bengaluru, Karnataka, India",
       "description": "Other - Full-time",
       "company": "PhonePe",
-      "scrapedAt": "2026-12-21T19:55:47.108Z"
+      "scrapedAt": "2026-12-22T06:57:46.980Z"
+    },
+    {
+      "title": "Forward Deployed Engineer - Denmark",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR349190/forward-deployed-engineer-denmark/",
+      "location": "Not specified",
+      "description": "Forward Deployed Engineer - Denmark",
+      "company": "Salesforce",
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
+    },
+    {
+      "title": "Senior Offensive Security Researcher",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR353563/senior-offensive-security-researcher/",
+      "location": "Not specified",
+      "description": "Senior Offensive Security Researcher",
+      "company": "Salesforce",
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
+    },
+    {
+      "title": "Solution Engineer - Regrello",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR363123/solution-engineer-regrello/",
+      "location": "Not specified",
+      "description": "Solution Engineer - Regrello",
+      "company": "Salesforce",
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
+    },
+    {
+      "title": "Staff Software Engineer, Data Infrastructure",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR363305/staff-software-engineer-data-infrastructure/",
+      "location": "Not specified",
+      "description": "Staff Software Engineer, Data Infrastructure",
+      "company": "Salesforce",
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
+    },
+    {
+      "title": "Technical Operations Senior Analyst",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR366146/technical-operations-senior-analyst/",
+      "location": "Not specified",
+      "description": "Technical Operations Senior Analyst",
+      "company": "Salesforce",
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
+    },
+    {
+      "title": "Senior Success Architect - Marketing cloud",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR369850/senior-success-architect-marketing-cloud/",
+      "location": "Not specified",
+      "description": "Senior Success Architect - Marketing cloud",
+      "company": "Salesforce",
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
+    },
+    {
+      "title": "Senior Motion Designer",
+      "link": "https://www.salesforce.com/company/careers/jobs/JR370384/senior-motion-designer/",
+      "location": "Not specified",
+      "description": "Senior Motion Designer",
+      "company": "Salesforce",
+      "scrapedAt": "2026-12-22T06:57:56.222Z"
     },
     {
       "title": "Engineering and Product",
@@ -435,7 +451,7 @@
       "location": "Not specified",
       "description": "Engineering and Product",
       "company": "Adobe",
-      "scrapedAt": "2026-12-21T19:56:07.356Z"
+      "scrapedAt": "2026-12-22T06:58:05.708Z"
     }
   ]
 }
